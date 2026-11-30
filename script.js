@@ -2,7 +2,7 @@
 // DATA TANGGAL AKAD
 // ======================
 
-const weddingDate = new Date("Oct 10, 2026 08:00:00").getTime();
+const weddingDate = new Date("Dec 27, 2026 08:00:00").getTime();
 
 const countdown = setInterval(() => {
 
