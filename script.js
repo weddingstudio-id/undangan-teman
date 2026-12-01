@@ -9,7 +9,7 @@
 
   // Masukkan URL Google Apps Script milik Lutfi & Mia
   // setelah Google Sheets selesai disiapkan.
-  const SCRIPT_URL = "";
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwk3qbQfMn9XYovO0JuzbBfaQxx7UScIBKVcBfmH4Ty4NHhHpw0MsMIaBZsnnnOvQ_5LQ/exec";
 
   // Tanggal akad: 27 Desember 2026 pukul 08.00 WIB
   const WEDDING_DATE = new Date(2026, 11, 27, 8, 0, 0).getTime();
