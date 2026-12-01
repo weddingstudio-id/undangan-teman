@@ -1,871 +1,244 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<!-- WhatsApp Link Preview -->
-<meta property="og:title" content="The Wedding Of Miftah & Wika">
-<meta property="og:description" content="Tanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://wikahw0123-crypto.github.io/wedding-miftah-wika/">
-<meta property="og:image" content="https://wikahw0123-crypto.github.io/wedding-miftah-wika/assets/images/og-image.jpeg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Wedding Of Lutfi & Mia">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e8eadf">
 
-<title>The Wedding Of Lutfi & Mia</title>
+  <title>The Wedding of Lutfi &amp; Mia</title>
+  <meta name="description" content="Undangan pernikahan Lutfi & Mia. Dengan memohon rahmat dan ridha Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada hari bahagia kami.">
 
-<meta name="description" content="Wedding Invitation Lutfi & Mia">
+  <!-- Ganti URL dan gambar preview setelah GitHub Pages aktif -->
+  <meta property="og:title" content="The Wedding of Lutfi &amp; Mia">
+  <meta property="og:description" content="Dengan memohon rahmat dan ridha Allah SWT, kami mengundang Anda untuk hadir di hari bahagia kami.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/cover.jpg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-    
-<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <!-- Tombol musik -->
+  <button id="musicToggle" class="music-btn" type="button" aria-label="Putar atau jeda musik">♫</button>
 
-<button id="musicToggle" class="music-btn">
-🎵
-</button>
-    
-<section id="cover">
-
-    <!-- Dekorasi bunga -->
-    <div class="cover-flower flower-left"></div>
-    <div class="cover-flower flower-right"></div>
-
-    <!-- Overlay -->
-    <div class="overlay"></div>
-
-    <!-- Isi Cover -->
+  <!-- COVER / HALAMAN PEMBUKA -->
+  <section id="cover" class="cover">
+    <div class="cover-overlay"></div>
     <div class="cover-content">
+      <p class="eyebrow">The Wedding Of</p>
+      <h1 class="cover-names">Lutfi <span>&amp;</span> Mia</h1>
+      <p class="cover-date">Minggu, 27 Desember 2026</p>
 
-        <p class="small-text">
-            The Wedding Of
+      <div class="guest-box">
+        <p>Kepada Yth.</p>
+        <h2 id="guest-name">Bapak/Ibu/Saudara/i</h2>
+        <p>Di tempat</p>
+      </div>
+
+      <button id="openInvitation" class="primary-btn" type="button">
+        <span aria-hidden="true">✉</span> Buka Undangan
+      </button>
+    </div>
+  </section>
+
+  <audio id="music" preload="none" loop playsinline>
+    <source src="assets/music/For the Rest in My Life.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ISI UNDANGAN -->
+  <main id="main-content">
+    <!-- PEMBUKAAN -->
+    <section class="intro section-pad">
+      <div class="section-inner">
+        <p class="arabic bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+        <h2 class="section-title">Dengan Memohon Ridha Allah SWT</h2>
+        <p class="body-copy">
+          Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud
+          menyelenggarakan walimatul ‘ursy putra-putri kami. Merupakan
+          suatu kehormatan dan kebahagiaan bagi kami apabila
+          Bapak/Ibu/Saudara/i berkenan hadir serta memberikan doa restu.
         </p>
+        <p class="quran-quote">
+          “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan
+          pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung
+          dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu
+          rasa kasih dan sayang.”
+        </p>
+        <p class="quote-source">QS. Ar-Rum: 21</p>
+      </div>
+    </section>
 
-        <h1>
-            Luthfi <span>&</span> Mia
-        </h1>
+    <!-- PROFIL MEMPELAI -->
+    <section class="couple section-pad">
+      <div class="section-inner">
+        <p class="eyebrow">Kedua Mempelai</p>
+        <h2 class="section-title">Lutfi &amp; Mia</h2>
+        <p class="section-subtitle">Dua insan yang InsyaAllah akan memulai perjalanan bersama</p>
 
-        <div class="guest-box">
-            <p>Kepada Yth.</p>
+        <div class="couple-grid">
+          <article class="person-card">
+            <div class="portrait-frame">
+              <img src="assets/images/groom.png" alt="Ilustrasi mempelai pria">
+            </div>
+            <h3>Lutfi Mukhtar Shihab</h3>
+            <p class="parent-label">Putra dari</p>
+            <p class="parent-names">Bapak Koko Abdul Kadir<br>&amp;<br>Ibu Tiktik Atikah</p>
+          </article>
 
-            <h3 id="guest-name">
-                Bapak/Ibu/Saudara/i
-            </h3>
+          <div class="couple-divider" aria-hidden="true">&amp;</div>
+
+          <article class="person-card">
+            <div class="portrait-frame">
+              <img src="assets/images/bride.jpg" alt="Ilustrasi mempelai wanita">
+            </div>
+            <h3>Mia Amalia Zulqodah</h3>
+            <p class="parent-label">Putri dari</p>
+            <p class="parent-names">Bapak Yana Somantri<br>&amp;<br>Ibu Elil Saskilah</p>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <button id="openInvitation">
-            💌 Buka Undangan
-        </button>
-
-    </div>
-
-</section>
-    
-<!-- MUSIC -->
-
-<audio
-id="music"
-preload="auto"
-loop
-playsinline
-src="assets/music/For the Rest in My Life.mp3">
-</audio>
-
-<!-- MAIN CONTENT -->
-
-<div id="main-content">
-
-<!-- HERO -->
-
-<section class="hero">
-
-    <div class="container reveal">
-
-        <div class="hero-content reveal">
-
-            <p class="hero-small bismillah">
-    بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
-</p>
-
-           <h1 class="hero-title">
-Luthfi <span>&</span> Mia
-</h1>
-
-            <p class="hero-date">
-                27 Desember 2026
-            </p>
-
-            <div class="hero-quote">
-
-                <p>
-
-                    "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."
-
-                </p>
-
-                <h4>
-                    QS. Ar-Rum : 21
-                </h4>
-
-            </div>
-
-            <div class="scroll-indicator">
-
-                ↓
-
-            </div>
-
+    <!-- COUNTDOWN -->
+    <section id="countdown" class="countdown-section section-pad">
+      <div class="section-inner">
+        <p class="eyebrow">Save The Date</p>
+        <h2 class="section-title">Menuju Hari Bahagia</h2>
+        <p class="event-date">Minggu, 27 Desember 2026</p>
+        <div class="countdown-wrapper" aria-label="Hitung mundur menuju akad">
+          <div class="count-box"><span id="days">00</span><small>Hari</small></div>
+          <div class="count-box"><span id="hours">00</span><small>Jam</small></div>
+          <div class="count-box"><span id="minutes">00</span><small>Menit</small></div>
+          <div class="count-box"><span id="seconds">00</span><small>Detik</small></div>
         </div>
-
-    </div>
-
-</section>
-    
-<section class="opening">
-
-<div class="container reveal">
-
-<div class="opening-content reveal">
-
-<h2 class="opening-title">
-Assalamu'alaikum Wr. Wb.
-</h2>
-
-<div class="opening-divider">
-❦
-</div>
-
-<p class="opening-text">
-
-Dengan memohon rahmat dan ridha Allah SWT,
-kami bermaksud mengundang Bapak/Ibu/Saudara/i
-untuk hadir pada acara pernikahan kami.
-
-Merupakan suatu kehormatan dan kebahagiaan
-bagi kami apabila Bapak/Ibu/Saudara/i
-berkenan hadir serta memberikan doa restu.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- COUPLE -->
-
-<section class="couple">
-
-<div class="container reveal">
-
-<h2 class="section-title">
-Mempelai
-</h2>
-
-<p class="section-subtitle">
-Pasangan yang berbahagia
-</p>
-
-<div class="couple-wrapper">
-
-<div class="person">
-
-<div class="photo-frame">
-<img src="assets/images/groom.png" alt="Luthfi">
-</div>
-
-<h3>
-Lutfi Mukhtar Shihab
-</h3>
-
-<p class="parent-title">
-Putra dari
-</p>
-
-<p class="parent-name">
-Bapak Koko Abdul Kodir
-<br>
-&
-<br>
-Ibu Tiktik Atikah
-</p>
-
-<a
-href="https://instagram.com/lutfi"
-target="_blank"
-class="instagram-btn">
-
-@lutfi
-
-</a>
-
-</div>
-
-<div class="heart-divider">
-❦
-</div>
-
-<div class="person">
-
-<div class="photo-frame">
-<img src="assets/images/bride.jpg" alt="Mia">
-</div>
-
-<h3>
-Mia Amalia Zulqodah
-</h3>
-
-<p class="parent-title">
-Putri dari
-</p>
-
-<p class="parent-name">
-Bapak Yana Somantri
-<br>
-&
-<br>
-Ibu Elil Saskiah
-</p>
-  
-<a
-href="https://instagram.com/myzlqdh"
-target="_blank"
-class="instagram-btn">
-
-@myzlqdh
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-  <!-- =========================
-COUNTDOWN
-========================= -->
-<section id="countdown" class="countdown-section">
- <div class="container reveal">
-
-<div class="count-ornament">
-    ❦
-</div>
-      
-    <span class="section-subtitle">
-      Save The Date
-    </span>
-
-    <h2 class="section-title">
-      Menuju Hari Bahagia
-    </h2>
-
-    <div class="countdown-wrapper">
-
-      <div class="count-box">
-        <span id="days">00</span>
-        <small>Hari</small>
       </div>
+    </section>
 
-      <div class="count-box">
-        <span id="hours">00</span>
-        <small>Jam</small>
-      </div>
-
-      <div class="count-box">
-        <span id="minutes">00</span>
-        <small>Menit</small>
-      </div>
-
-      <div class="count-box">
-        <span id="seconds">00</span>
-        <small>Detik</small>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- =========================
-ACARA
-========================= -->
-<section id="event" class="event-section">
-
-   <div class="container reveal">
-
-        <span class="section-subtitle">
-            Wedding Event
-        </span>
-
-       <h2 class="section-title">
-    Rangkaian Acara
-</h2>
-
-<div class="event-wrapper">
-
-        <div class="event-card">
-
-            <div class="event-icon">
-                💍
-            </div>
-
+    <!-- RANGKAIAN ACARA -->
+    <section id="event" class="event-section section-pad">
+      <div class="section-inner">
+        <p class="eyebrow">Wedding Event</p>
+        <h2 class="section-title">Rangkaian Acara</h2>
+        <div class="event-grid">
+          <article class="event-card">
+            <span class="event-symbol" aria-hidden="true">◇</span>
             <h3>Akad Nikah</h3>
-
-           <p class="event-date">
-    <strong>Ahad, 27 Desember 2026</strong>
-</p>
-
-            <p class="event-time">
-                Pukul 08.00 WIB
-            </p>
-
+            <p class="event-date">Minggu, 27 Desember 2026</p>
+            <p class="event-time">Pukul 08.00 WIB</p>
+          </article>
+          <article class="event-card">
+            <span class="event-symbol" aria-hidden="true">❀</span>
+            <h3>Resepsi</h3>
+            <p class="event-date">Minggu, 27 Desember 2026</p>
+            <p class="event-time">Pukul 11.00 WIB – selesai</p>
+          </article>
         </div>
-
-        <div class="event-divider">
-            ❦
-        </div>
-
-      <div class="event-card">
-
-    <div class="event-icon">
-        ❤️
-    </div>
-
-    <h3>Resepsi</h3>
-
-    <p class="event-date">
-        <strong>Ahad, 27 Desember 2026</strong>
-    </p>
-
-    <p class="event-time">
-        Pukul 11.00 – Selesai
-    </p>
-
-</div>
-
       </div>
-
-    </div>
-
-</section>
-
-<!-- =========================
-LOKASI
-========================= -->
-<section id="location" class="location-section">
-
-<div class="container reveal">
-
-<div class="count-ornament">
-❦
-</div>
-
-<span class="section-subtitle">
-Lokasi Acara
-</span>
-
-<h2 class="section-title">
-Tempat Berlangsungnya Acara
-</h2>
-
-<p class="location-place">
-Rumah Mempelai Wanita
-</p>
-
-<p class="location-address">
-
-Kp. Tegal Parung, RT 04/RW 07, Desa Cibunyi, Kecamatan Bayongbong, Garut.
-</p>
-
-<a
-href="https://maps.app.goo.gl/GeY2Sk7hBGXp5RpLA"
-target="_blank"
-class="btn-map">
-
-📍 Buka Google Maps
-
-</a>
-
-<div class="map-wrapper">
-
-<iframe
-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.4616637718063!2d107.90828617357184!3d-7.301915971780219!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68af0061a8809d%3A0x49c02e78bb9bca37!2sRafa!5e0!3m2!1sid!2sid!4v1782265683110!5m2!1sid!2sid"
-loading="lazy">
-</iframe>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-PERJALANAN KAMI
-========================= -->
-<section id="story" class="story-section">
-
-<div class="container reveal">
-
-<div class="count-ornament">
-❦
-</div>
-
-<span class="section-subtitle">
-Perjalanan Kami
-</span>
-
-<h2 class="section-title">
-Jejak Langkah Menuju Hari Bahagia
-</h2>
-
-<div class="story-wrapper">
-
-<!-- Card 1 -->
-
-<div class="story-card">
-
-<div class="story-badge">
-2025
-</div>
-
-<h3>
-
-<span class="story-icon">🤍</span>
-
-Pertemuan
-
-</h3>
-
-<p>
-
-Oktober 2025 menjadi awal kami saling mengenal.
-Tak lama kemudian, pada November 2025,
-kami dipertemukan dalam sebuah pertemuan pertama yang sederhana.
-Siapa sangka,
-dari langkah kecil itulah Allah mulai menuliskan kisah kami
-hingga akhirnya membawa kami menuju hari yang penuh kebahagiaan.
-
-</p>
-
-</div>
-
-<!-- Card 2 -->
-
-<div class="story-card">
-
-<div class="story-badge">
-2026
-</div>
-
-<h3>
-
-<span class="story-icon">💍</span>
-
-Khitbah
-
-</h3>
-
-<p>
-
-Dengan niat yang baik dan penuh kesungguhan,
-pada Februari 2026
-kami memutuskan melangkah ke tahap yang lebih serius
-melalui prosesi khitbah.
-Semoga setiap langkah kami
-senantiasa berada dalam ridha Allah SWT.
-
-</p>
-
-</div>
-
-<!-- Card 3 -->
-
-<div class="story-card">
-
-<div class="story-badge">
-2026
-</div>
-
-<h3>
-
-<span class="story-icon">🤲</span>
-
-Menuju Hari Bahagia
-
-</h3>
-
-<p>
-
-InsyaAllah, pada 10 Oktober 2026
-kami akan mengikat janji suci
-dalam ikatan pernikahan.
-Dengan memohon doa dan restu,
-semoga Allah SWT menjadikan rumah tangga kami
-dipenuhi sakinah, mawaddah, wa rahmah.
-
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-ADAB WALIMAH
-========================= -->
-
-<section id="adab" class="adab-section">
-
-<div class="container reveal">
-
-<div class="count-ornament">
-❦
-</div>
-
-<span class="section-subtitle">
-Adab Walimah
-</span>
-
-<h2 class="section-title">
-Adab Menghadiri Walimah
-</h2>
-
-<div class="adab-wrapper">
-
-<div class="adab-card">
-
-<div class="adab-icon">
-🤲
-</div>
-
-<h3>Mendoakan Pengantin</h3>
-
-<p>
-
-Berikan doa terbaik agar rumah tangga kami
-senantiasa dipenuhi keberkahan,
-sakinah, mawaddah, wa rahmah.
-
-</p>
-
-</div>
-
-<div class="adab-card">
-
-<div class="adab-icon">
-🥼
-</div>
-
-<h3>Berpakaian Sopan</h3>
-
-<p>
-
-Mari menghadiri walimah
-dengan pakaian yang rapi,
-sopan, dan tetap menjaga syariat.
-
-</p>
-
-</div>
-
-<div class="adab-card">
-
-<div class="adab-icon">
-✨
-</div>
-
-<h3>Menghormati Sesama</h3>
-
-<p>
-
-Menjaga tutur kata,
-menghormati tamu lain,
-serta tidak mengganggu jalannya acara.
-
-</p>
-
-</div>
-
-<div class="adab-card">
-
-<div class="adab-icon">
-🤍
-</div>
-
-<h3>Menyebarkan Kebahagiaan</h3>
-
-<p>
-
-Semoga kehadiran kita menjadi
-sarana mempererat silaturahmi
-dan membawa keberkahan.
-
-</p>
-
-</div>
-
-</div>
-
-<div class="hadith-box">
-
-<i>
-
-"Apabila salah seorang di antara kalian diundang ke walimah,
-maka hendaklah ia memenuhinya."
-
-</i>
-
-<br><br>
-
-<b>HR. Bukhari & Muslim</b>
-
-</div>
-
-</div>
-
-</section>
-    
-<!-- RSVP -->
-
-<section class="rsvp">
-
-<div class="container reveal">
-
-<div class="count-ornament">
-❦
-</div>
-
-<span class="section-subtitle">
-RSVP
-</span>
-    
-<h2 class="section-title">
-Kehadiran & Ucapan
-</h2>
-
-<div class="wish-counter">
-
-💌 Total Ucapan
-
-<span id="wishCount">
-0
-</span>
-
-</div>
-  
-<form id="wishForm">
-
-<input
-type="text"
-id="nama"
-placeholder="Nama Anda"
-required>
-
-<select id="kehadiran" required>
-
-<option value="">
-Konfirmasi Kehadiran
-</option>
-
-<option value="Hadir">
-Hadir
-</option>
-
-<option value="Tidak Hadir">
-Tidak Hadir
-</option>
-
-</select>
-
-<textarea
-id="ucapan"
-placeholder="Tulis ucapan dan doa..."
-required>
-</textarea>
-
-<button type="submit">
-Kirim Ucapan
-</button>
-
-<p id="rsvpMessage"></p>
-  
-</form>
-
-<div id="wishList"></div>
-
-</div>
-
-</section>
-
-<!-- =========================
-WEDDING GIFT
-========================= -->
-
-<section id="gift" class="gift-section">
-
-<div class="container reveal">
-
-<div class="count-ornament">
-    ❦
-</div>
-    
-<span class="section-subtitle">
-Wedding Gift
-</span>
-
-<h2 class="section-title">
-Kirim Hadiah
-</h2>
-
-<p class="gift-text">
-
-Doa restu Anda merupakan karunia yang sangat berarti bagi kami.
-
-Namun apabila ingin memberikan tanda kasih,
-Anda dapat mengirimkan melalui rekening berikut.
-
-</p>
-
-<div class="gift-wrapper">
-
-<div class="gift-card">
-
-<h3>
-🏦 Bank BSI
-</h3>
-
-<p class="rekening-name">
-a.n. Mia Amalia Zulqodah
-</p>
-
-<h4>
-7233 • 9723 • 33
-</h4>
-  
-<button id="copyMia">
-Salin Nomor Rekening
-</button>
-
-<p id="copyMsgMia"></p>
-  
-</div>
-
-<div class="gift-card">
-
-<h3>
-🏦 Bank BRI
-</h3>
-
-<p class="rekening-name">
-a.n. Lutfi Mukhtar Shihab
-</p>
-
-<h4>
-4158 • 0102 • 8864 • 500
-</h4>
-  
-<button id="copyLutfi">
-Salin Nomor Rekening
-</button>
-
-<p id="copyMsgLutfi"></p>  
-  
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- =========================
-PENUTUP
-========================= -->
-
-<section id="closing" class="closing-section">
-
-   <div class="container reveal">
-
-        <div class="closing-ornament">
-            ❦
-        </div>
-
-        <span class="section-subtitle">
-            Terima Kasih
-        </span>
-
-        <h2 class="section-title">
-            Sampai Bertemu di Hari Bahagia Kami
-        </h2>
-
-        <p class="closing-text">
-
-            Merupakan suatu kebahagiaan dan kehormatan bagi kami
-            apabila Bapak/Ibu/Saudara/i berkenan hadir
-            serta memberikan doa restu
-            pada hari bahagia kami.
-
+    </section>
+
+    <!-- LOKASI: TAUTAN GOOGLE MAPS MENYUSUL -->
+    <section id="location" class="location-section section-pad">
+      <div class="section-inner">
+        <img class="section-illustration" src="assets/images/venue.jpg" alt="Ilustrasi tempat acara">
+        <p class="eyebrow">Lokasi Acara</p>
+        <h2 class="section-title">Tempat Berlangsungnya Acara</h2>
+        <p class="location-name">Kediaman Mempelai Wanita</p>
+        <p class="location-address">
+          Kp. Tegal Parung, RT 04/RW 07, Desa Cibunyi,
+          Kecamatan Bayongbong, Kabupaten Garut, Jawa Barat.
+        </p>
+        <p class="location-note">Tautan Google Maps akan ditambahkan.</p>
+        <!-- Setelah tautan Maps diterima, tambahkan tombol/link lokasi di sini. -->
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section id="rsvp" class="rsvp-section section-pad">
+      <div class="section-inner">
+        <img class="section-illustration small-illustration" src="assets/images/envelope.jpg" alt="Ilustrasi amplop">
+        <p class="eyebrow">RSVP</p>
+        <h2 class="section-title">Konfirmasi Kehadiran</h2>
+        <p class="body-copy">Mohon kesediaan Bapak/Ibu/Saudara/i untuk mengisi konfirmasi kehadiran dan menyampaikan doa.</p>
+
+        <div class="wish-counter">Total Ucapan <strong id="wishCount">0</strong></div>
+        <form id="wishForm" class="rsvp-form">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder="Nama Anda" maxlength="80" required>
+
+          <label for="kehadiran">Konfirmasi Kehadiran</label>
+          <select id="kehadiran" name="kehadiran" required>
+            <option value="">Pilih konfirmasi</option>
+            <option value="Hadir">Hadir</option>
+            <option value="Tidak Hadir">Tidak Hadir</option>
+          </select>
+
+          <label for="ucapan">Ucapan dan Doa</label>
+          <textarea id="ucapan" name="ucapan" rows="4" maxlength="500" placeholder="Tuliskan ucapan dan doa..." required></textarea>
+
+          <button class="primary-btn" type="submit">Kirim Ucapan</button>
+          <p id="rsvpMessage" role="status" aria-live="polite"></p>
+        </form>
+        <div id="wishList" class="wish-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- HADIAH PERNIKAHAN -->
+    <section id="gift" class="gift-section section-pad">
+      <div class="section-inner">
+        <img class="section-illustration small-illustration" src="assets/images/wedding-rings.jpg" alt="Ilustrasi cincin pernikahan">
+        <p class="eyebrow">Wedding Gift</p>
+        <h2 class="section-title">Tanda Kasih</h2>
+        <p class="body-copy">
+          Doa restu Bapak/Ibu/Saudara/i merupakan hadiah yang sangat berarti
+          bagi kami. Namun, apabila ingin berbagi tanda kasih, dapat melalui
+          rekening berikut.
         </p>
 
-        <p class="closing-text">
+        <div class="gift-grid">
+          <article class="gift-card">
+            <h3>Bank BRI</h3>
+            <p class="account-name">Lutfi Mukhtar Shihab</p>
+            <p class="account-number">415801028864500</p>
+            <button class="copy-account-btn" type="button" data-copy="415801028864500" data-message="copyMessageBri">Salin Nomor Rekening</button>
+            <p id="copyMessageBri" class="copy-message" role="status" aria-live="polite"></p>
+          </article>
 
-            Atas kehadiran dan doa restunya,
-            kami ucapkan terima kasih.
-
-        </p>
-
-        <p class="closing-salam">
-
-            Wassalamu'alaikum Wr. Wb.
-
-        </p>
-
-        <div class="closing-name">
-
-            <h2>
-                Lutfi
-                <span>&</span>
-                Mia
-            </h2>
-
+          <article class="gift-card">
+            <h3>Bank BSI</h3>
+            <p class="account-name">Mia Amalia Zulqodah</p>
+            <p class="account-number">7233972333</p>
+            <button class="copy-account-btn" type="button" data-copy="7233972333" data-message="copyMessageBsi">Salin Nomor Rekening</button>
+            <p id="copyMessageBsi" class="copy-message" role="status" aria-live="polite"></p>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <div class="closing-ornament">
-            ❦
-        </div>
+    <!-- PENUTUP -->
+    <section id="closing" class="closing-section section-pad">
+      <div class="section-inner">
+        <p class="eyebrow">Terima Kasih</p>
+        <h2 class="section-title">Merupakan Kebahagiaan bagi Kami</h2>
+        <p class="body-copy">
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
+          Bapak/Ibu/Saudara/i berkenan hadir serta memberikan doa restu.
+          Atas kehadiran dan doa yang diberikan, kami mengucapkan terima kasih.
+        </p>
+        <p class="closing-salam">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+        <img class="closing-flower" src="assets/images/flower-corner.jpg" alt="" aria-hidden="true">
+        <h2 class="closing-names">Lutfi <span>&amp;</span> Mia</h2>
+      </div>
+    </section>
 
-    </div>
+    <footer class="site-footer">
+      <p>Dengan penuh rasa syukur, Lutfi &amp; Mia</p>
+    </footer>
+  </main>
 
-</section>  
-
-<footer class="footer">
-
-<p>
-Made with ❤️ by weddingstudio-id
-</p>
-
-</footer>
-
-</div>
-  
-<script src="script.js"></script>
-    
+  <script src="script.js"></script>
 </body>
-
 </html>
