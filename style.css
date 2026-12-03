@@ -982,7 +982,7 @@ a:focus-visible {
   display: none !important;
 }
 
-#story .story-wrapper .story-card:nth-child(3) h3 {
+#countdown .section-title {
   color: #F5F0E6 !important;
   -webkit-text-fill-color: #F5F0E6 !important;
 }
