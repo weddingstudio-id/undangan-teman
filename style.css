@@ -795,3 +795,175 @@ a:focus-visible {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* ==========================================
+   REVISI DESAIN LUTFI & MIA
+   ========================================== */
+
+/* 1. Warna judul setiap bagian */
+.section-title {
+  color: #526b53 !important;
+}
+
+.section-title,
+.section-title * {
+  text-shadow: none;
+}
+
+/* Label kecil pada bagian berlatar terang */
+.eyebrow {
+  color: #617761;
+}
+
+#cover .eyebrow,
+.countdown-section .eyebrow,
+.closing-section .eyebrow {
+  color: #f5f1e6;
+}
+
+/* 2. Foto mempelai berbentuk lingkaran */
+.portrait-frame {
+  width: min(100%, 225px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  padding: 7px;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 50%;
+}
+
+/* 3. Posisi groom, &, bride */
+.couple-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(10px, 3vw, 32px);
+}
+
+.couple-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  height: auto;
+  margin: 0;
+  background: transparent;
+  color: #b79a65;
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1;
+}
+
+/* 4. Angka countdown lebih besar */
+.count-box {
+  padding: 20px 8px;
+}
+
+.count-box > span {
+  display: block;
+  color: #fffdf7;
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 7vw, 65px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.count-box small {
+  display: block;
+  margin-top: 10px;
+  color: #f5f1e6;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* 5. Tulisan waktu wedding event */
+.event-card .event-date {
+  color: #526b53 !important;
+  font-weight: 600;
+}
+
+.event-card .event-time {
+  color: #344c37 !important;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 6. Indikator tombol musik ON/OFF */
+.music-btn {
+  position: fixed;
+  isolation: isolate;
+  font-size: 22px;
+  font-weight: bold;
+  transition: .25s ease;
+}
+
+.music-btn.is-playing {
+  background: #526b53;
+  color: #fffdf7;
+  border-color: #526b53;
+  animation: musicPulse 2s infinite;
+}
+
+.music-btn:not(.is-playing)::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  width: 2px;
+  height: 28px;
+  background: #a24f48;
+  border-radius: 2px;
+  transform: rotate(42deg);
+  pointer-events: none;
+}
+
+@keyframes musicPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(82,107,83,.25);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(82,107,83,0);
+  }
+}
+
+/* 7. Penyesuaian tampilan HP */
+@media (max-width: 640px) {
+  .couple-grid {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+    align-items: start;
+  }
+
+  .portrait-frame {
+    width: min(100%, 155px);
+    padding: 5px;
+  }
+
+  .couple-divider {
+    padding-top: 45px;
+    font-size: 38px;
+  }
+
+  .count-box > span {
+    font-size: clamp(38px, 12vw, 55px);
+  }
+
+  .event-card .event-time {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-btn.is-playing {
+    animation: none;
+  }
+}
