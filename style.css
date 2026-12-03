@@ -978,3 +978,47 @@ a:focus-visible {
     animation: none;
   }
 }
+
+#closing .section-title {
+  color: #F5F0E6 !important;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.15);
+}
+
+#closing::before,
+#closing::after,
+#closing .section-inner::before,
+#closing .section-inner::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Garis bingkai berada di belakang foto */
+.portrait-frame {
+  position: relative;
+  overflow: visible !important;
+  isolation: isolate;
+  border: none !important;
+  background: transparent !important;
+}
+
+/* Garis lingkaran sebagai lapisan belakang */
+.portrait-frame::before {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border: 1px solid rgba(180, 154, 106, .65);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+/* Foto dan bunga berada di lapisan depan */
+.portrait-frame img {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
