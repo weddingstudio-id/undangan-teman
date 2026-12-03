@@ -826,19 +826,36 @@ a:focus-visible {
   color: #f5f1e6;
 }
 
-/* 2. Foto mempelai berbentuk lingkaran */
+/* Frame lingkaran dibuat lebih kecil */
 .portrait-frame {
-  width: min(100%, 225px);
+  position: relative;
+  width: min(100%, 180px);
   aspect-ratio: 1 / 1;
   border-radius: 50%;
-  overflow: hidden;
-  padding: 7px;
+  overflow: visible;
+  padding: 0;
+  margin: 0 auto 22px;
+  background: transparent;
 }
 
+/* Garis lingkaran */
+.portrait-frame::before {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(180,154,106,.45);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+/* Ukuran foto tetap */
 .portrait-frame img {
-  width: 90%;
-  height: 90%;
-  aspect-ratio: 1 / 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(90vw, 190px);
+  height: min(90vw, 190px);
   object-fit: contain;
   object-position: center;
   border-radius: 50%;
