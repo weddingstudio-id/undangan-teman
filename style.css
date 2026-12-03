@@ -982,6 +982,7 @@ a:focus-visible {
   display: none !important;
 }
 
-#story .story-card:last-child h3 {
+#story .story-wrapper .story-card:nth-child(3) h3 {
   color: #F5F0E6 !important;
+  -webkit-text-fill-color: #F5F0E6 !important;
 }
