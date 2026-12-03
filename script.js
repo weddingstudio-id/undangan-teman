@@ -189,26 +189,29 @@
     }
   }
 
-  function updateMusicButton(isPlaying) {
-    const button = musicButton();
-    if (!button) return;
 
-    button.classList.toggle("is-playing", isPlaying);
+function updateMusicButton(isPlaying) {
+  const button = musicButton();
+  if (!button) return;
 
-    button.setAttribute(
-      "aria-label",
-      isPlaying ? "Matikan musik" : "Putar musik"
-    );
+  button.classList.toggle("is-playing", isPlaying);
 
-    button.setAttribute(
-      "aria-pressed",
-      String(isPlaying)
-    );
+  button.textContent = "♫";
 
-    button.title = isPlaying
-      ? "Matikan musik"
-      : "Putar musik";
-  }
+  button.setAttribute(
+    "aria-label",
+    isPlaying ? "Matikan musik" : "Putar musik"
+  );
+
+  button.setAttribute(
+    "aria-pressed",
+    String(isPlaying)
+  );
+
+  button.title = isPlaying
+    ? "Musik sedang menyala"
+    : "Musik sedang mati";
+}
 
   // Jeda musik saat pengguna meninggalkan tab.
   document.addEventListener("visibilitychange", () => {
