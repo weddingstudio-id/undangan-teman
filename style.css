@@ -320,8 +320,8 @@ section {
 }
 
 .portrait-frame img {
-  width: 100%;
-  height: 100%;
+  width: 95%;
+  height: 95%;
   object-fit: cover;
   object-position: center;
 }
@@ -836,8 +836,8 @@ a:focus-visible {
 }
 
 .portrait-frame img {
-  width: 100%;
-  height: 100%;
+  width: 95%;
+  height: 95%;
   aspect-ratio: 1 / 1;
   object-fit: contain;
   object-position: center;
