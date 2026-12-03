@@ -302,28 +302,23 @@ section {
 }
 
 .portrait-frame {
-  position: relative;
-  width: min(100%, 250px);
-  aspect-ratio: 4 / 5;
+  width: 100%;
+  aspect-ratio: auto;
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+  padding: 0;
   margin: 0 auto 22px;
-  padding: 9px;
-  border: 1px solid rgba(92, 115, 95, .42);
-  background: rgba(255,255,255,.48);
-}
-
-.portrait-frame::before {
-  position: absolute;
-  inset: 4px;
-  border: 1px solid rgba(180,154,106,.45);
-  content: "";
-  pointer-events: none;
+  background: transparent;
 }
 
 .portrait-frame img {
-  width: 90%;
-  height: 90%;
-  object-fit: cover;
-  object-position: center;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
 }
 
 .parent-label {
@@ -826,39 +821,24 @@ a:focus-visible {
   color: #f5f1e6;
 }
 
-/* Frame lingkaran dibuat lebih kecil */
 .portrait-frame {
-  position: relative;
-  width: min(100%, 180px);
-  aspect-ratio: 1 / 1;
-  border-radius: 50%;
+  width: 100%;
+  aspect-ratio: auto;
+  border: none;
+  border-radius: 0;
   overflow: visible;
   padding: 0;
   margin: 0 auto 22px;
   background: transparent;
 }
 
-/* Garis lingkaran */
-.portrait-frame::before {
-  position: absolute;
-  inset: 0;
-  border: 1px solid rgba(180,154,106,.45);
-  border-radius: 50%;
-  content: "";
-  pointer-events: none;
-}
-
-/* Ukuran foto tetap */
 .portrait-frame img {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: min(90vw, 190px);
-  height: min(90vw, 190px);
+  display: block;
+  width: 100%;
+  height: auto;
   object-fit: contain;
-  object-position: center;
-  border-radius: 50%;
+  border: none;
+  border-radius: 0;
 }
 
 /* 3. Posisi groom, &, bride */
