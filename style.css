@@ -982,6 +982,6 @@ a:focus-visible {
   display: none !important;
 }
 
-#story .section-title {
+#story .story-card:last-child h3 {
   color: #F5F0E6 !important;
 }
