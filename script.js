@@ -177,18 +177,19 @@
     });
   }
 
-  async function playMusic() {
-    const audio = audioElement();
-    if (!audio) return;
+async function playMusic() {
+  const audio = audioElement();
+  if (!audio) return;
 
-    try {
-      await audio.play();
-      updateMusicButton(true);
-    } catch (error) {
-      updateMusicButton(false);
-    }
+  try {
+    audio.volume = 1;
+    await audio.play();
+    updateMusicButton(true);
+  } catch (error) {
+    console.error("Musik gagal diputar:", error);
+    updateMusicButton(false);
   }
-
+}
 
 function updateMusicButton(isPlaying) {
   const button = musicButton();
