@@ -257,3 +257,69 @@ footer small {
     font-size: 25px;
   }
 }
+
+/* TOMBOL DASHBOARD */
+
+.dashboard-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#exportButton {
+  border: 1px solid var(--sage);
+  background: white;
+  color: var(--sage);
+  padding: 11px 16px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#exportButton:hover {
+  background: var(--sage-light);
+}
+
+/* FILTER RSVP */
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  border: 1px solid #e2e6dc;
+  background: white;
+  color: var(--muted);
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter-btn.active {
+  background: var(--sage);
+  color: white;
+  border-color: var(--sage);
+}
+
+.filter-btn:hover {
+  border-color: var(--sage);
+}
+
+@media (max-width: 520px) {
+  .dashboard-actions {
+    justify-content: flex-end;
+  }
+
+  #exportButton,
+  #refreshButton {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+}
