@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --sage: #526B53;
+  --sage-light: #e8eee4;
+  --cream: #f8f6ef;
+  --dark: #344435;
+  --muted: #858b80;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  padding: 30px 16px;
+}
+
+.dashboard {
+  max-width: 850px;
+  margin: auto;
+}
+
+.dashboard-header {
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.eyebrow {
+  color: var(--sage);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.dashboard-header h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 55px;
+  margin: 8px 0;
+  color: var(--sage);
+}
+
+.dashboard-header h1 span {
+  font-style: italic;
+  color: #a6ad91;
+}
+
+.subtitle {
+  font-size: 14px;
+}
+
+.wedding-date {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 20px 0 35px;
+}
+
+.summary-card {
+  background: white;
+  border-radius: 16px;
+  padding: 22px 12px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(52, 68, 53, 0.06);
+}
+
+.summary-card span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.summary-card strong {
+  display: block;
+  font-size: 30px;
+  margin-top: 8px;
+  color: var(--sage);
+}
+
+.guest-section {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(52, 68, 53, 0.06);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  margin-top: 4px;
+}
+
+#refreshButton {
+  border: none;
+  background: var(--sage);
+  color: white;
+  padding: 11px 16px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#refreshButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #e2e6dc;
+  border-radius: 12px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+#searchInput:focus {
+  border-color: var(--sage);
+}
+
+.last-updated {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 13px 0 18px;
+}
+
+.guest-list {
+  display: grid;
+  gap: 13px;
+}
+
+.guest-card {
+  border: 1px solid #edf0e9;
+  border-radius: 13px;
+  padding: 17px;
+}
+
+.guest-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.guest-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.guest-status {
+  font-size: 10px;
+  padding: 6px 11px;
+  border-radius: 30px;
+  background: var(--sage-light);
+  color: var(--sage);
+}
+
+.guest-status.absent {
+  background: #f5eae6;
+  color: #9b6251;
+}
+
+.guest-message {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #62695e;
+  margin-top: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.guest-time {
+  display: block;
+  font-size: 10px;
+  color: #a0a59a;
+  margin-top: 10px;
+}
+
+.info-message {
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.info-message.error {
+  color: #a34f43;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  color: var(--sage);
+  font-size: 12px;
+}
+
+footer small {
+  display: block;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 520px) {
+  .dashboard-header h1 {
+    font-size: 45px;
+  }
+
+  .summary {
+    gap: 8px;
+  }
+
+  .summary-card {
+    padding: 17px 5px;
+  }
+
+  .summary-card span {
+    font-size: 10px;
+  }
+
+  .summary-card strong {
+    font-size: 25px;
+  }
+
+  .guest-section {
+    padding: 18px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+}
