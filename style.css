@@ -1021,9 +1021,9 @@ a:focus-visible {
   margin: 28px auto;
   border: 1px solid rgba(255,255,255,.25);
   border-radius: 50px;
-  color: #fffaf0;
-  background: linear-gradient(135deg, #a47751, #805437);
-  box-shadow: 0 8px 20px rgba(128,84,55,.22);
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #526B53, #405641);
+  box-shadow: 0 8px 20px rgba(64,86,65,.22);
   font-family: inherit;
   font-size: 15px;
   font-weight: 700;
@@ -1033,6 +1033,6 @@ a:focus-visible {
 
 .btn-map:hover {
   transform: translateY(-3px);
-  background: linear-gradient(135deg, #b48760, #906344);
-  box-shadow: 0 12px 24px rgba(128,84,55,.28);
+  background: linear-gradient(135deg, #647D65, #526B53);
+  box-shadow: 0 12px 24px rgba(64,86,65,.28);
 }
