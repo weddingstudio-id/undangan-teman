@@ -44,9 +44,15 @@
           <h2>Daftar Konfirmasi</h2>
         </div>
 
-        <button id="refreshButton" type="button">
-          ↻ Perbarui
-        </button>
+        <div class="dashboard-actions">
+  <button id="exportButton" type="button">
+    ↓ Unduh Excel
+  </button>
+
+  <button id="refreshButton" type="button">
+    ↻ Perbarui
+  </button>
+</div>
       </div>
 
       <input
@@ -54,7 +60,20 @@
         id="searchInput"
         placeholder="Cari nama atau ucapan..."
       >
+<div class="filter-buttons">
+  <button class="filter-btn active" data-filter="all">
+    Semua
+  </button>
 
+  <button class="filter-btn" data-filter="hadir">
+    Hadir
+  </button>
+
+  <button class="filter-btn" data-filter="tidak hadir">
+    Tidak Hadir
+  </button>
+</div>
+      
       <p id="lastUpdated" class="last-updated">
         Memuat data...
       </p>
