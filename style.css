@@ -1078,3 +1078,78 @@ a:focus-visible {
 .event-card .event-time {
   margin-top: 12px;
 }
+
+/* DEKORASI PEMBUKAAN */
+.intro {
+  position: relative;
+  padding-top: 48px;
+  padding-bottom: 80px;
+  overflow: hidden;
+}
+
+/* Bunga sudut kiri dan kanan */
+.intro::before,
+.intro::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  width: 145px;
+  height: 165px;
+  background-image: url("assets/images/flower-corner.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+  opacity: 0.75;
+  z-index: 0;
+}
+
+.intro::before {
+  left: 0;
+}
+
+.intro::after {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+/* Isi tetap berada di atas dekorasi */
+.intro .section-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.intro .bismillah {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  line-height: 1.8;
+  color: var(--sage-800);
+  text-align: center;
+}
+
+.intro .eyebrow {
+  margin: 8px auto 28px;
+  color: var(--sage-700);
+  font-size: 11px;
+  line-height: 1.9;
+  letter-spacing: .18em;
+}
+
+.intro .section-title {
+  margin-bottom: 24px;
+  font-size: clamp(1.9rem, 5vw, 2.7rem);
+  line-height: 1.15;
+}
+
+.intro .quran-quote {
+  position: relative;
+  margin-top: 35px;
+  padding: 30px 24px;
+  border-top: 1px solid rgba(82, 107, 83, .25);
+  border-bottom: 1px solid rgba(82, 107, 83, .25);
+  color: var(--sage-800);
+}
+
+.intro .quote-source {
+  margin-top: 14px;
+  color: var(--sage-700);
+}
