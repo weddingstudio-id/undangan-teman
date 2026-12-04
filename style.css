@@ -502,9 +502,28 @@ section {
 }
 
 .wish-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   margin: 22px 0;
   color: var(--sage-700);
-  font-size: 12px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.wish-counter strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #526B53;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 .rsvp-form {
