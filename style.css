@@ -1055,3 +1055,26 @@ a:focus-visible {
   background: linear-gradient(135deg, #647D65, #526B53);
   box-shadow: 0 12px 24px rgba(64,86,65,.28);
 }
+
+/* Memadatkan jarak dalam kartu acara */
+.event-card {
+  padding: 30px 24px;
+}
+
+/* Judul Akad Nikah dan Resepsi */
+.event-card h3 {
+  margin-top: 16px;
+  margin-bottom: 22px;
+}
+
+/* Tanggal dan tahun */
+.event-card .event-date {
+  margin-top: 0;
+  margin-bottom: 18px;
+  line-height: 1.3;
+}
+
+/* Jam acara */
+.event-card .event-time {
+  margin-top: 12px;
+}
