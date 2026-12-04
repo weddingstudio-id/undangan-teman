@@ -30,22 +30,25 @@
   // NAMA TAMU DARI URL (?to=Nama+Tamu)
   // =========================================================
 
-  function setGuestName() {
-    const guestBox = $("#guest-box");
-    if (!guestBox) return;
+ function setGuestName() {
+  const guestBox = $(".guest-box");
+  if (!guestBox) return;
 
-    const params = new URLSearchParams(window.location.search);
-    const guestName = params.get("to");
+  const params = new URLSearchParams(window.location.search);
+  const guestName = params.get("to");
 
-    const nameTarget =
-      $("#guest-name") ||
-      $(".guest-name", guestBox);
+  const nameTarget =
+    $("#guest-name") ||
+    $(".guest-name", guestBox);
 
-    if (nameTarget && guestName && guestName.trim()) {
-      nameTarget.textContent = guestName.trim();
-    }
+  if (nameTarget) {
+    nameTarget.textContent =
+      guestName && guestName.trim()
+        ? guestName.trim()
+        : "Bapak/Ibu/Saudara/i";
   }
-
+}
+   
   // =========================================================
   // COUNTDOWN
   // =========================================================
