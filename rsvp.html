@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#526B53">
+
+  <title>Dashboard RSVP | Lutfi & Mia</title>
+
+  <link rel="stylesheet" href="rsvp.css">
+</head>
+
+<body>
+  <main class="dashboard">
+
+    <header class="dashboard-header">
+      <p class="eyebrow">Wedding Reception</p>
+      <h1>Lutfi <span>&</span> Mia</h1>
+      <p class="subtitle">Dashboard Konfirmasi Kehadiran</p>
+      <p class="wedding-date">27 Desember 2026</p>
+    </header>
+
+    <section class="summary">
+      <article class="summary-card total">
+        <span>Total RSVP</span>
+        <strong id="totalCount">0</strong>
+      </article>
+
+      <article class="summary-card hadir">
+        <span>Hadir</span>
+        <strong id="hadirCount">0</strong>
+      </article>
+
+      <article class="summary-card tidak-hadir">
+        <span>Tidak Hadir</span>
+        <strong id="tidakHadirCount">0</strong>
+      </article>
+    </section>
+
+    <section class="guest-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Guest List</p>
+          <h2>Daftar Konfirmasi</h2>
+        </div>
+
+        <button id="refreshButton" type="button">
+          ↻ Perbarui
+        </button>
+      </div>
+
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Cari nama atau ucapan..."
+      >
+
+      <p id="lastUpdated" class="last-updated">
+        Memuat data...
+      </p>
+
+      <div id="loadingMessage" class="info-message">
+        Mengambil data RSVP...
+      </div>
+
+      <div id="errorMessage" class="info-message error" hidden>
+        Data belum dapat dimuat. Silakan coba lagi.
+      </div>
+
+      <div id="emptyMessage" class="info-message" hidden>
+        Belum ada data RSVP.
+      </div>
+
+      <div id="guestList" class="guest-list"></div>
+    </section>
+
+    <footer>
+      <p>Dashboard RSVP Lutfi & Mia</p>
+      <small>Data diperbarui otomatis dari Google Sheets</small>
+    </footer>
+
+  </main>
+
+  <script src="rsvp.js"></script>
+</body>
+</html>
