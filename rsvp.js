@@ -19,6 +19,10 @@ const searchInput = document.getElementById("searchInput");
 
 let allGuests = [];
 
+let activeFilter = "all";
+
+const exportButton = document.getElementById("exportButton");
+const filterButtons = document.querySelectorAll(".filter-btn");
 
 // =======================================
 // MEMUAT DATA RSVP
@@ -82,6 +86,30 @@ function getField(item, field) {
   return key ? item[key] : "";
 }
 
+// =======================================
+// FORMAT TANGGAL DAN WAKTU RSVP
+// =======================================
+
+function formatTimestamp(value) {
+  if (!value) return "";
+
+  const date = new Date(value);
+
+  if (Number.isNaN(date.getTime())) {
+    return String(value);
+  }
+
+  return new Intl.DateTimeFormat("id-ID", {
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+    timeZone: "Asia/Jakarta"
+  }).format(date);
+}
+
 function updateDashboard() {
   const total = allGuests.length;
 
@@ -104,7 +132,6 @@ function updateDashboard() {
   renderGuests();
 }
 
-
 // =======================================
 // MENAMPILKAN DAFTAR TAMU
 // =======================================
@@ -117,11 +144,19 @@ function renderGuests() {
   const filtered = allGuests.filter(item => {
     const nama = String(getField(item, "nama"));
     const ucapan = String(getField(item, "ucapan"));
+    const status = String(getField(item, "kehadiran"))
+      .trim()
+      .toLowerCase();
 
-    return (
+    const matchKeyword =
       nama.toLowerCase().includes(keyword) ||
-      ucapan.toLowerCase().includes(keyword)
-    );
+      ucapan.toLowerCase().includes(keyword);
+
+    const matchFilter =
+      activeFilter === "all" ||
+      status === activeFilter;
+
+    return matchKeyword && matchFilter;
   });
 
   if (allGuests.length === 0) {
@@ -138,7 +173,6 @@ function renderGuests() {
 
   emptyMessage.hidden = true;
 
-  // Data terbaru ditampilkan lebih dahulu jika timestamp tersedia.
   filtered.sort((a, b) => {
     const dateA = new Date(getField(a, "timestamp")).getTime();
     const dateB = new Date(getField(b, "timestamp")).getTime();
@@ -170,7 +204,7 @@ function renderGuests() {
     status.className = "guest-status";
     status.textContent = kehadiran;
 
-    if (String(kehadiran).toLowerCase() === "tidak hadir") {
+    if (String(kehadiran).trim().toLowerCase() === "tidak hadir") {
       status.classList.add("absent");
     }
 
@@ -184,13 +218,7 @@ function renderGuests() {
     if (timestamp) {
       const time = document.createElement("small");
       time.className = "guest-time";
-
-      const parsedDate = new Date(timestamp);
-
-      time.textContent = Number.isNaN(parsedDate.getTime())
-        ? timestamp
-        : parsedDate.toLocaleString("id-ID");
-
+      time.textContent = formatTimestamp(timestamp);
       card.appendChild(time);
     }
 
@@ -198,6 +226,63 @@ function renderGuests() {
   });
 }
 
+// =======================================
+// UNDUH DATA RSVP
+// =======================================
+
+function exportRSVP() {
+  if (allGuests.length === 0) {
+    alert("Belum ada data RSVP untuk diunduh.");
+    return;
+  }
+
+  const headers = [
+    "Tanggal RSVP",
+    "Nama",
+    "Kehadiran",
+    "Ucapan"
+  ];
+
+  function escapeCSV(value) {
+    let text = String(value ?? "");
+
+    // Mencegah isi sel dianggap sebagai rumus Excel.
+    if (/^[=+\-@\t\r]/.test(text)) {
+      text = "'" + text;
+    }
+
+    return '"' + text.replace(/"/g, '""') + '"';
+  }
+
+  const rows = allGuests.map(item => [
+    formatTimestamp(getField(item, "timestamp")),
+    getField(item, "nama"),
+    getField(item, "kehadiran"),
+    getField(item, "ucapan")
+  ]);
+
+  const csv = [
+    headers,
+    ...rows
+  ].map(row => row.map(escapeCSV).join(",")).join("\r\n");
+
+  const blob = new Blob(
+    ["\uFEFF" + csv],
+    { type: "text/csv;charset=utf-8;" }
+  );
+
+  const url = URL.createObjectURL(blob);
+
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "Data-RSVP-Lutfi-Mia.csv";
+
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+
+  URL.revokeObjectURL(url);
+}
 
 // =======================================
 // TOMBOL DAN PENCARIAN
@@ -206,6 +291,22 @@ function renderGuests() {
 refreshButton.addEventListener("click", loadRSVP);
 
 searchInput.addEventListener("input", renderGuests);
+
+exportButton.addEventListener("click", exportRSVP);
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    activeFilter = button.dataset.filter;
+
+    filterButtons.forEach(btn => {
+      btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    renderGuests();
+  });
+});
 
 
 // =======================================
